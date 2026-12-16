@@ -5,9 +5,12 @@ const tools = [
   { name: "Node.js", level: 80, short: "No" },
   { name: "TypeScript", level: 65, short: "Ts" },
   { name: "MongoDB", level: 85, short: "Mo" },
+  { name: "SQL", level: 90, short: "sq" },
+  { name: "MySQL", level: 90, short: "mysq" },
   { name: "Express.js", level: 80, short: "Ex" },
+  { name: "Django", level: 85, short: "dj" },
   { name: "Supabase", level: 70, short: "Su" },
-  { name: "SQL", level: 65, short: "Sq" },
+  
 ];
 
 export function Tools() {

@@ -36,7 +36,7 @@ export function Footer() {
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">
             B.Tech Computer Science & Engineering graduate and aspiring
             Full-Stack Developer passionate about building modern web
-            applications using the MERN stack.
+            applications using the MERN & Python Full stack.
           </p>
 
           {/* Social Links */}
@@ -117,7 +117,7 @@ export function Footer() {
           </p>
 
           <p>
-            Built with React, Node.js, Express &amp; MongoDB.
+            Built with React, Node.js, Express,Django &amp; MongoDB and SQL.
           </p>
 
         </div>

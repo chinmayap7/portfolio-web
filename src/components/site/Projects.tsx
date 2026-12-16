@@ -15,54 +15,48 @@ type Project = {
 };
 
 const projects: Project[] = [
-  {
-    title: "Nova Commerce — Headless Storefront",
-    body: "A MERN storefront with catalogue search, checkout and an admin dashboard for inventory.",
-    tools: ["React", "Node", "MongoDB", "Stripe"],
-    features: ["Stripe checkout", "Faceted search", "Admin dashboard", "Order tracking"],
-    image: ecommerce,
-    href: "https://nova-commerce.vercel.app",
-  },
-  {
-    title: "Pulse Analytics — SaaS Dashboard",
-    body: "Real-time metrics platform with role-based access and websocket-driven charts.",
-    tools: ["TypeScript", "Express", "Redis", "Recharts"],
-    features: ["Live websockets", "Role-based access", "Scheduled reports", "CSV export"],
-    image: analytics,
-    href: "https://pulse-analytics.vercel.app",
-  },
-  {
-    title: "Loop — Team Chat Application",
-    body: "Realtime messaging app with presence, typing indicators and file sharing.",
-    tools: ["Socket.io", "React", "MongoDB"],
-    features: ["Presence & typing", "File sharing", "Push notifications", "Threaded replies"],
-    image: chat,
-    href: "https://loop-chat.vercel.app",
-  },
-  {
-    title: "Orbit CRM — Sales Pipeline",
-    body: "Drag-and-drop deal pipeline with automated follow-ups and email sync.",
-    tools: ["Next.js", "Node", "PostgreSQL"],
-    features: ["Kanban pipeline", "Email sync", "Automations", "Team reporting"],
-    image: analytics,
-    href: "https://orbit-crm.vercel.app",
-  },
-  {
-    title: "Fleetly — Logistics Tracker",
-    body: "Live vehicle tracking with route optimisation and driver performance insights.",
-    tools: ["React", "Express", "MongoDB", "Maps API"],
-    features: ["Live GPS", "Route optimiser", "Driver scores", "Geofencing"],
-    image: ecommerce,
-    href: "https://fleetly-app.vercel.app",
-  },
-  {
-    title: "Learnly — Course Platform",
-    body: "Video-first learning platform with quizzes, certificates and progress tracking.",
-    tools: ["Next.js", "Node", "MongoDB", "Mux"],
-    features: ["Video lessons", "Quizzes", "Certificates", "Progress tracking"],
-    image: chat,
-    href: "https://learnly-platform.vercel.app",
-  },
+ {
+  title: "Hastashilpi – Handloom & Saree E-Commerce",
+  body: "An e-commerce platform for showcasing and selling traditional handloom sarees and handcrafted products, with customer shopping features and an admin dashboard.",
+  tools: [
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Supabase",
+    "PostgreSQL",
+    "Razorpay",
+    "Shiprocket",
+    "Git",
+    "Vercel"
+  ],
+  features: [
+    "Product Catalog",
+    "Google Authentication",
+    "Shopping Cart",
+    "Order Management",
+    "Payment Integration",
+    "Shipping Management",
+    "Admin Dashboard"
+  ],
+  image: "C:\Users\cpani\Desktop\PROJECTS\portfolio_web\src\assets\hastashilpi_pro.png", 
+  href: "https://hastashilpinew.vercel.app"
+},
+ {
+  title: "Job Portal Web Application — MERN Stack",
+  body: "A full-stack job portal that allows recruiters to post and manage job openings while job seekers can browse jobs, upload resumes, and apply for suitable positions.",
+  tools: ["MongoDB","SQL","Django", "Express.js", "React.js", "Node.js", "Clerk Auth", "Tailwind CSS", "Axios", "Vercel", "Postman"],
+  features: [
+    "Recruiter and Job Seeker Authentication",
+    "Role-based Access Control",
+    "Job Posting and Management",
+    "Job Search and Application",
+    "Resume Upload",
+    "Recruiter Dashboard",
+    "Application Management"
+  ],
+  image: "/images/hastashilpi.png",
+  href: "https://job-portal-client-eosin-nine.vercel.app/"
+},
 ];
 
 export function Projects() {

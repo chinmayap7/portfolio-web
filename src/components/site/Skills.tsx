@@ -19,6 +19,7 @@ const services = [
     points: [
       "Node.js",
       "Express.js",
+      "Django",
       "REST APIs",
       "Authentication",
     ],
@@ -47,7 +48,6 @@ const services = [
   {
     title: "Programming & Problem Solving",
     points: [
-      "Java",
       "Python",
       "Data Structures",
       "Algorithms",

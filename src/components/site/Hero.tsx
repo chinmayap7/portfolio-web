@@ -9,8 +9,8 @@ const socials = [
 ];
 
 const tags = [
-  { label: "MongoDB", role: "Database" },
-  { label: "Express + Node", role: "Backend" },
+  { label: "MongoDB & SQL", role: "Database" },
+  { label: "Express + Node & Django ", role: "Backend" },
   { label: "React", role: "Frontend" },
 ];
 
@@ -25,7 +25,7 @@ export function Hero() {
           <Reveal>
             <span className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-3 py-1 text-[10px] font-medium text-muted-foreground sm:px-4 sm:py-1.5 sm:text-xs">
               <span className="h-2 w-2 rounded-full bg-primary" />
-              MERN Stack Developer
+              Full Stack Developer
             </span>
           </Reveal>
 
@@ -38,7 +38,7 @@ export function Hero() {
             </h1>
 
             <p className="mt-3 max-w-xl text-xs text-muted-foreground sm:mt-4 sm:text-base">
-              B.Tech CSE graduate and aspiring MERN Stack Developer building
+              B.Tech CSE graduate and aspiring Full Stack Developer building
               responsive and user-friendly web applications.
             </p>
           </Reveal>
@@ -51,7 +51,7 @@ export function Hero() {
         >
           <img
   src={portrait}
-  alt="Chinmaya Panigrahy - MERN Stack Developer"
+  alt="Chinmaya Panigrahy - Full Stack Developer"
   width={1024}
   height={1280}
   fetchPriority="high"
@@ -71,7 +71,7 @@ export function Hero() {
               </p>
 
               <p className="text-xs text-muted-foreground">
-                MERN & Full Stack Development
+                MERN & Python Full Stack Development
               </p>
             </div>
 

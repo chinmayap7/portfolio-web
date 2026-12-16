@@ -96,14 +96,14 @@ export const Route =
 
         // Browser tab title
         {
-          title: "Chinmaya Panigrahy | MERN Stack Developer",
+          title: "Chinmaya Panigrahy | Full Stack Developer",
         },
 
         // SEO description
         {
           name: "description",
           content:
-            "Portfolio of Chinmaya Panigrahy, a MERN Stack Developer building responsive and user-friendly web applications.",
+            "Portfolio of Chinmaya Panigrahy, a Full Stack Developer building responsive and user-friendly web applications.",
         },
 
         // Author

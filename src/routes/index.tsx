@@ -11,10 +11,10 @@ import { Contact } from "@/components/site/Contact";
 import { Footer } from "@/components/site/Footer";
 import { ScrollToTop } from "@/components/site/ScrollToTop";
 
-const title = "Chinmaya Panigrahy — MERN Stack Developer Portfolio";
+const title = "Chinmaya Panigrahy — Full Stack Python Developer Portfolio";
 
 const description =
-  "Portfolio of Chinmaya Panigrahy, a MERN stack developer building fast, scalable React, Node.js and MongoDB products. See projects, experience and get in touch.";
+  "Portfolio of Chinmaya Panigrahy, a Full stack Python developer building fast, scalable React, Node.js,Djanggo,SQl and MongoDB products. See projects, experience and get in touch.";
 
 export const Route = createFileRoute("/")({
   component: Index,

@@ -23,9 +23,9 @@ export function About() {
 
           <p className="text-base leading-relaxed text-muted-foreground">
             I'm a Computer Science and Engineering graduate with hands-on
-            experience in MERN Stack development. I enjoy building responsive,
+            experience in Full Stack development. I enjoy building responsive,
             user-friendly web applications using React.js, Node.js,
-            Express.js, and MongoDB.
+            Express.js, Django, SQL and MongoDB.
           </p>
 
           <p className="mt-4 text-base leading-relaxed text-muted-foreground">
